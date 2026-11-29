@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tic Tac Toe</title>
+
+    <link rel="stylesheet" href="Tic_tak.css">
+</head>
+
+<body>
+
+    <div class="game">
+
+        <h1>Tic Tac Toe</h1>
+
+        <p id="turn">Player X's Turn</p>
+
+        <div class="board">
+
+            <button class="box" onclick="makeMove(0)"></button>
+            <button class="box" onclick="makeMove(1)"></button>
+            <button class="box" onclick="makeMove(2)"></button>
+
+            <button class="box" onclick="makeMove(3)"></button>
+            <button class="box" onclick="makeMove(4)"></button>
+            <button class="box" onclick="makeMove(5)"></button>
+
+            <button class="box" onclick="makeMove(6)"></button>
+            <button class="box" onclick="makeMove(7)"></button>
+            <button class="box" onclick="makeMove(8)"></button>
+
+        </div>
+
+        <h2 id="result"></h2>
+
+        <button class="reset" onclick="resetGame()">
+            Reset Game
+        </button>
+
+    </div>
+
+    <script src="Tic_Tac.js"></script>
+
+</body>
+</html>
